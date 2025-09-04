@@ -1,0 +1,82 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+ 
+}
+
+.header {
+  
+  width: 1000px;
+  height: 33%;
+  display: flex;
+   margin-bottom: 20px;
+}
+
+.news_block {
+  width: 60%;
+
+}
+
+.news_sections {
+  display: flex;
+ 
+}
+.news_section-title {
+   margin-right: 10px;
+}
+
+.news {
+  display: flex;
+  
+}
+
+.icon {
+  width: 25px;
+  height: 25px;
+}
+
+.news_exchange-rate {
+  display: flex;
+  
+}
+.rate {
+  margin-right: 20px;
+  size: 10px;
+}
+
+
+.main {
+  height: 33%;
+   margin-bottom: 20px;
+}
+.tabs {
+  display: flex;
+}
+.tab {
+  margin-right: 20px;
+
+}
+.search{
+  display: flex;
+}
+.search-img{
+  width: 10%;
+}
+
+.search-text {
+text-align: left ;
+}
+
+.cards {
+  width: 100%;
+	height: 320px;
+	display: flex;
+	flex-direction: row;
+	flex-wrap: wrap;
+}
+
+.card {
+  width: 380px;
+}
